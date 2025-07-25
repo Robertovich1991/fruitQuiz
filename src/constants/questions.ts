@@ -17,8 +17,8 @@ export const quizData = [
     images: [
       require('../assets/images/kiwi.png'),
       require('../assets/images/Strawberry.png'),
-      require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/raspberry.png'),
+      require('../assets/images/cherry.png'),
     ],
   },
   {
@@ -26,7 +26,7 @@ export const quizData = [
     options: ['Lemon', 'Grapefruit', 'Lime', 'Tangerine'],
     correctAnswer: 'Grapefruit',
     images: [
-      require('../assets/images/Grapefruit.png'),
+      require('../assets/images/lemon.png'),
       require('../assets/images/Tangerine.png'),
       require('../assets/images/Mango.png'),
       require('../assets/images/Tangerine.png'),
@@ -37,8 +37,8 @@ export const quizData = [
     options: ['Apricot', 'Fig', 'Plum', 'Date'],
     correctAnswer: 'Plum',
     images: [
-      require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/apricot.png'),
+      require('../assets/images/fig.png'),
       require('../assets/images/Plum.png'),
       require('../assets/images/Date.png'),
     ],
@@ -81,10 +81,10 @@ export const quizData = [
     options: ['Tomato', 'Avocado', 'Lime', 'Cucumber'],
     correctAnswer: 'Avocado',
     images: [
-      require('../assets/images/apple.png'),
+      require('../assets/images/tomato.png'),
       require('../assets/images/Avocado.png'),
       require('../assets/images/Lime.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/cucumber.png'),
     ],
   },
   {
@@ -95,7 +95,7 @@ export const quizData = [
       require('../assets/images/apple.png'),
       require('../assets/images/grape.png'),
       require('../assets/images/Orange.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/melon.png'),
     ],
   },
   {
@@ -105,7 +105,7 @@ export const quizData = [
     images: [
       require('../assets/images/kiwi.png'),
       require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/fig.png'),
       require('../assets/images/Pineapple.png'),
     ],
   },
@@ -125,7 +125,7 @@ export const quizData = [
     options: ['Pear', 'Peach', 'Apple', 'Strawberry'],
     correctAnswer: 'Apple',
     images: [
-      require('../assets/images/apple.png'),
+      require('../assets/images/pear.png'),
       require('../assets/images/Peach.png'),
       require('../assets/images/apple.png'),
       require('../assets/images/Strawberry.png'),
@@ -147,9 +147,9 @@ export const quizData = [
     options: ['Fig', 'Date', 'Cherry', 'Grape'],
     correctAnswer: 'Date',
     images: [
-      require('../assets/images/apple.png'),
+      require('../assets/images/fig.png'),
       require('../assets/images/Date.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/cherry.png'),
       require('../assets/images/grape.png'),
     ],
   },
@@ -215,7 +215,7 @@ export const quizData = [
     images: [
       require('../assets/images/Blueberry.png'),
       require('../assets/images/Strawberry.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/raspberry.png'),
       require('../assets/images/Pineapple.png'),
     ],
   },
@@ -225,7 +225,7 @@ export const quizData = [
     correctAnswer: 'Grape',
     images: [
       require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/cherry.png'),
       require('../assets/images/grape.png'),
       require('../assets/images/Plum.png'),
     ],
@@ -258,7 +258,7 @@ export const quizData = [
     correctAnswer: 'Orange',
     images: [
       require('../assets/images/Orange.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/fig.png'),
       require('../assets/images/Date.png'),
       require('../assets/images/apple.png'),
     ],
@@ -269,9 +269,9 @@ export const quizData = [
     correctAnswer: 'Longan',
     images: [
       require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/Longan.png'),
       require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/fig.png'),
     ],
   },
   {
@@ -279,9 +279,9 @@ export const quizData = [
     options: ['Strawberry', 'Raspberry', 'Cherry', 'Apple'],
     correctAnswer: 'Strawberry',
     images: [
-      require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/Strawberry.png'),
+      require('../assets/images/raspberry.png'),
+      require('../assets/images/cherry.png'),
       require('../assets/images/apple.png'),
     ],
   },
@@ -301,9 +301,9 @@ export const quizData = [
     options: ['Cherry', 'Lychee', 'Blackberry', 'Pomegranate'],
     correctAnswer: 'Lychee',
     images: [
-      require('../assets/images/apple.png'),
+      require('../assets/images/cherry.png'),
       require('../assets/images/Lychee.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/raspberry.png'),
       require('../assets/images/Pomegranate.png'),
     ],
   },
@@ -325,8 +325,8 @@ export const quizData = [
     images: [
       require('../assets/images/apple.png'),
       require('../assets/images/grape.png'),
-      require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/cherry.png'),
+      require('../assets/images/tomato.png'),
     ],
   },
   {
@@ -334,7 +334,7 @@ export const quizData = [
     options: ['Lemon', 'Grapefruit', 'Tangerine', 'Lime'],
     correctAnswer: 'Tangerine',
     images: [
-      require('../assets/images/apple.png'),
+      require('../assets/images/lemon.png'),
       require('../assets/images/Grapefruit.png'),
       require('../assets/images/Tangerine.png'),
       require('../assets/images/Lime.png'),
@@ -357,7 +357,7 @@ export const quizData = [
     correctAnswer: 'Peach',
     images: [
       require('../assets/images/Peach.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/apricot.png'),
       require('../assets/images/Plum.png'),
       require('../assets/images/apple.png'),
     ],
@@ -368,7 +368,7 @@ export const quizData = [
     correctAnswer: 'Watermelon',
     images: [
       require('../assets/images/Dragonfruit.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/melon.png'),
       require('../assets/images/Watermelon.png'),
       require('../assets/images/Pineapple.png'),
     ],
@@ -380,7 +380,7 @@ export const quizData = [
     images: [
       require('../assets/images/Date.png'),
       require('../assets/images/Pomegranate.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/fig.png'),
       require('../assets/images/Pineapple.png'),
     ],
   },
@@ -390,7 +390,7 @@ export const quizData = [
     correctAnswer: 'Grape',
     images: [
       require('../assets/images/Watermelon.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/cucumber.png'),
       require('../assets/images/grape.png'),
       require('../assets/images/Avocado.png'),
     ],
@@ -402,7 +402,7 @@ export const quizData = [
     images: [
       require('../assets/images/Avocado.png'),
       require('../assets/images/Mango.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/Peach.png'),
       require('../assets/images/banana.png'),
     ],
   },
@@ -412,7 +412,7 @@ export const quizData = [
     correctAnswer: 'Rose apple',
     images: [
       require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/apple.png'),
       require('../assets/images/Mango.png'),
       require('../assets/images/Pineapple.png'),
     ],
@@ -425,7 +425,7 @@ export const quizData = [
       require('../assets/images/apple.png'),
       require('../assets/images/banana.png'),
       require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/Pomegranate.png'),
     ],
   },
   {
@@ -436,7 +436,7 @@ export const quizData = [
       require('../assets/images/apple.png'),
       require('../assets/images/banana.png'),
       require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/Mango.png'),
     ],
   },
   {
@@ -444,10 +444,10 @@ export const quizData = [
     options: ['Banana', 'Orange', 'Apple', 'Cherry'],
     correctAnswer: 'Apple',
     images: [
-      require('../assets/images/apple.png'),
       require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/Orange.png'),
+      require('../assets/images/apple.png'),
+      require('../assets/images/cherry.png'),
     ],
   },
   {
@@ -455,9 +455,9 @@ export const quizData = [
     options: ['Dragon fruit', 'Guava', 'Durian', 'Passion fruit'],
     correctAnswer: 'Dragon fruit',
     images: [
-      require('../assets/images/apple.png'),
+      require('../assets/images/Dragonfruit.png'),
       require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/Durian.png'),
       require('../assets/images/Pineapple.png'),
     ],
   },
@@ -466,10 +466,10 @@ export const quizData = [
     options: ['Grapefruit', 'Lemon', 'Apple', 'Cherry'],
     correctAnswer: 'Grapefruit',
     images: [
+      require('../assets/images/Grapefruit.png'),
+      require('../assets/images/lemon.png'),
       require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/cherry.png'),
     ],
   },
   {
@@ -477,10 +477,10 @@ export const quizData = [
     options: ['Banana', 'Mango', 'Apple', 'Peach'],
     correctAnswer: 'Banana',
     images: [
-      require('../assets/images/apple.png'),
       require('../assets/images/banana.png'),
       require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/apple.png'),
+      require('../assets/images/Peach.png'),
     ],
   },
   {
@@ -489,8 +489,8 @@ export const quizData = [
     correctAnswer: 'Gooseberry',
     images: [
       require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/Gooseberry.png'),
+      require('../assets/images/fig.png'),
       require('../assets/images/Pineapple.png'),
     ],
   },
@@ -499,9 +499,9 @@ export const quizData = [
     options: ['Kiwi', 'Coconut', 'Date', 'Chestnut'],
     correctAnswer: 'Kiwi',
     images: [
-      require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/kiwi.png'),
+      require('../assets/images/Coconat.png'),
+      require('../assets/images/Date.png'),
       require('../assets/images/Pineapple.png'),
     ],
   },
@@ -510,10 +510,10 @@ export const quizData = [
     options: ['Peach', 'Apple', 'Pear', 'Mango'],
     correctAnswer: 'Apple',
     images: [
+      require('../assets/images/Peach.png'),
       require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/pear.png'),
       require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
     ],
   },
   {
@@ -521,10 +521,10 @@ export const quizData = [
     options: ['Banana', 'Papaya', 'Mango', 'Orange'],
     correctAnswer: 'Papaya',
     images: [
-      require('../assets/images/apple.png'),
       require('../assets/images/banana.png'),
+      require('../assets/images/Papaya.png'),
       require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/Orange.png'),
     ],
   },
   {
@@ -532,10 +532,10 @@ export const quizData = [
     options: ['Orange', 'Lemon', 'Lime', 'Grapefruit'],
     correctAnswer: 'Lime',
     images: [
-      require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/Orange.png'),
+      require('../assets/images/lemon.png'),
+      require('../assets/images/Lime.png'),
+      require('../assets/images/Grapefruit.png'),
     ],
   },
   {
@@ -543,10 +543,10 @@ export const quizData = [
     options: ['Durian', 'Pineapple', 'Jackfruit', 'Mango'],
     correctAnswer: 'Durian',
     images: [
-      require('../assets/images/apple.png'),
-      require('../assets/images/banana.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/Durian.png'),
       require('../assets/images/Pineapple.png'),
+      require('../assets/images/Mango.png'),
+      require('../assets/images/Mango.png'),
     ],
   },
 ];

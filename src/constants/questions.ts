@@ -27,8 +27,8 @@ export const quizData = [
     correctAnswer: 'Grapefruit',
     images: [
       require('../assets/images/lemon.png'),
-      require('../assets/images/Tangerine.png'),
-      require('../assets/images/Mango.png'),
+      require('../assets/images/Grapefruit.png'),
+      require('../assets/images/Lime.png'),
       require('../assets/images/Tangerine.png'),
     ],
   },
@@ -100,13 +100,13 @@ export const quizData = [
   },
   {
     question: '10. Which fruit has tiny black seeds and fuzzy brown skin?',
-    options: ['Kiwi', 'Passion fruit', 'Fig', 'Guava'],
+    options: ['Kiwi', 'Strawberry', 'Fig', 'Apple'],
     correctAnswer: 'Kiwi',
     images: [
       require('../assets/images/kiwi.png'),
-      require('../assets/images/banana.png'),
+      require('../assets/images/Strawberry.png'),
       require('../assets/images/fig.png'),
-      require('../assets/images/Pineapple.png'),
+      require('../assets/images/apple.png'),
     ],
   },
   {

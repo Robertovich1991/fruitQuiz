@@ -5532,6 +5532,11 @@ react-is@^19.1.0:
   resolved "https://registry.yarnpkg.com/react-is/-/react-is-19.1.0.tgz#805bce321546b7e14c084989c77022351bbdd11b"
   integrity sha512-Oe56aUPnkHyyDxxkvqtd7KkdQP5uIUfHxd5XTb3wE9d/kRnZLmKbDB0GWk919tdQ+mxxPtG6EAs6RMT6i1qtHg==
 
+react-native-appsflyer@^6.17.2:
+  version "6.17.2"
+  resolved "https://registry.yarnpkg.com/react-native-appsflyer/-/react-native-appsflyer-6.17.2.tgz#367ad64b790d24e6065c9c3e13ab81b6c5fe3aae"
+  integrity sha512-hDhU2VlicOptplW+ZWVT+k5XO/YsRLqPgA9sYuoxhrphcudV51QMx8rsh5nDEH8WQ3edT1+O9Exb5EBBeGDXAQ==
+
 react-native-gesture-handler@^2.27.1:
   version "2.27.1"
   resolved "https://registry.yarnpkg.com/react-native-gesture-handler/-/react-native-gesture-handler-2.27.1.tgz#8865b2345f4c65536517f20cedc420481fc72d49"

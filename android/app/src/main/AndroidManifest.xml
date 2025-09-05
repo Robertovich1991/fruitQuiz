@@ -3,8 +3,6 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.VIBRATE" />
-    <!-- AppsFlyer requires Google Play Services Advertising ID -->
-    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
 
     <application
         android:name=".MainApplication"
@@ -15,16 +13,6 @@
         android:theme="@style/AppTheme"
         android:supportsRtl="true"
         tools:replace="android:allowBackup">
-
-        <!-- AppsFlyer keys -->
-        <meta-data
-            android:name="AppsFlyerDevKey"
-            android:value="2Tbaxm8HrTqQvvYi3k2SjZ" />
-
-        <!-- Use package name as App ID for Android -->
-        <meta-data
-            android:name="AppsFlyerAppId"
-            android:value="com.fruitquizapp" />
 
         <activity
             android:name=".MainActivity"

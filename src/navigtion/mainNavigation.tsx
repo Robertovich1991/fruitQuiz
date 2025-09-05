@@ -4,12 +4,14 @@ import GameScreen from './gameScreen';
 import MainScreen from './mainScreen';
 import SettingsScreen from './settingsScreen';
 import WebViewScreen from './webViewScreen';
+import StatsScreen from './statsScreen';
 
 export type MainParamList = {
   MainScreen: { status?: string };
   GameScreen: undefined;
-  Settings: undefined
-  WebView: undefined
+  Settings: undefined;
+  WebView: undefined;
+  Stats: undefined;
 };
 
 const Stack = createStackNavigator<MainParamList>();
@@ -24,6 +26,7 @@ export function MainNavigation() {
         <Stack.Screen name={"GameScreen"} component={GameScreen} />
         <Stack.Screen name={"Settings"} component={SettingsScreen} />
         <Stack.Screen name="WebView" component={WebViewScreen} options={{ title: 'Game' }} />
+        <Stack.Screen name="Stats" component={StatsScreen} options={{ title: 'Statistics' }} />
 
       </Stack.Group>
     </Stack.Navigator>

@@ -1,4 +1,4 @@
-package com.fruitquizapp
+package com.aviatorquiz
 
 import android.app.Application
 import com.facebook.react.PackageList
